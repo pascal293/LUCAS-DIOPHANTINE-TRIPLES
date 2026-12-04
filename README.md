@@ -39,3 +39,7 @@ These were run before publishing the repository and gave the outputs above.
 ## Scope
 
 The computations are finite checks and support, but do not prove, statements beyond their stated range. Each program has a single implementation; no second, independent implementation has been written.
+
+## License
+
+The code is released under the MIT License; see the `LICENSE` file.
